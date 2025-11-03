@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, Button, StyleSheet } from 'react-native';
-import LoginForm from './scr/components/LoginForm';
-import HeroSection from './scr/components/HeroSection';
+import LoginForm from './src/components/LoginForm';
+import HeroSection from './src/components/HeroSection';
 
 const App = () => {
   const [count, setCount] = useState(0);
