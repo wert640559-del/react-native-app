@@ -1,15 +1,22 @@
 import React, { useState } from 'react';
-import { Text } from 'react-native';
-import SimpleList from './src/components/SimpleLlist';
-import FlatListExample from './src/components/FlatListExample';
-import MySectionList from './src/components/SectionList';
+import SimpleButtons from './src/components/SimpleButton';
+import FeedbackButtons from './src/components/FeedBackButton';
+import FormSubmit from './src/components/FormSubmit';
+import AdvancedTouches from './src/components/AdvancedTouches';
+import TouchExample from './src/components/Tugas-day-5/TouchExample';
+import Materi from './src/components/Materi';
 
 const App = () => {
+
+
   return (
     <>
-      {/* <SimpleList/> */}
-      {/* <FlatListExample/> */}
-      <MySectionList/>
+      {/* <FeedbackButtons/> */}
+      {/* <SimpleButtons/> */}
+      {/* <FormSubmit/> */}
+      {/* <Materi/> */}
+      {/* <AdvancedTouches/> */}
+      <TouchExample/>
     </>
   );
 };
