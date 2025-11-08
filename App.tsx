@@ -1,5 +1,6 @@
 import { StyleSheet, Text, View } from "react-native";
 import Login from "./src/pages/Login";
+import Tugas from "./src/pages/Tugas";
 
 export default function App() {
   return ( 
@@ -21,7 +22,8 @@ export default function App() {
       <View>
         <Text style={styles.text}></Text>
       </View> */}
-      <Login/>
+      {/* <Login/> */}
+      <Tugas/>
     </View>
   )
 }
